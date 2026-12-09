@@ -56,7 +56,7 @@ More projects and experiments are available in my [repositories](https://github.
 ## Connect
 
 - **GitHub:** [@lolstershwjav](https://github.com/lolstershwjav)
-- **LinkedIn:** Add your LinkedIn profile link here
+- **LinkedIn:** https://www.linkedin.com/in/abhijoysarkar92/
 
 ---
 
